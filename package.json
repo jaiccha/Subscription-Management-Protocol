@@ -4,7 +4,7 @@
   "description": "A visually stunning decentralized application (dApp) designed to handle recurring monthly SaaS payments using the Stellar network. It provides users with a single dashboard to view available Web3 services, subscribe, pause, or cancel subscriptions seamlessly.",
   "main": "server.js",
   "scripts": {
-    "build": "esbuild public/js/app.js --bundle --outfile=public/js/bundle.js --minify",
+    "build": "npx esbuild public/js/app.js --bundle --outfile=public/js/bundle.js --minify",
     "start": "npm run build && node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
